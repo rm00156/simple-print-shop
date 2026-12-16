@@ -57,7 +57,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: found.item.name,
     description: found.item.description,
     alternates: { canonical: `/products/${slug}/${itemSlug}` },
-    openGraph: openGraph(found.item.image ?? found.category.image, found.item.name),
+    openGraph: openGraph(
+      found.item.wideImage ?? found.item.image ?? found.category.image,
+      found.item.name,
+    ),
   };
 }
 
@@ -82,6 +85,7 @@ export default async function ProductPage({ params }: Props) {
 
   const WatermarkIcon = item.icon ?? category.icon;
   const heroImage = item.image ?? category.image;
+  const bannerImage = item.wideImage ?? heroImage;
   const otherItems = category.items.filter((i) => i.name !== item.name);
 
   // The items after this one, wrapping round to the start. This used to be the first
@@ -149,9 +153,9 @@ export default async function ProductPage({ params }: Props) {
       {/* Hero */}
       <section className="relative overflow-hidden">
         <div className="relative h-[400px] w-full sm:h-[500px] md:h-[560px]">
-          {heroImage ? (
+          {bannerImage ? (
             <Image
-              src={heroImage}
+              src={bannerImage}
               alt={item.name}
               fill
               loading="eager"

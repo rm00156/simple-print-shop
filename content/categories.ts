@@ -58,6 +58,11 @@ export type CategoryItem = {
   badge?: string;
   icon?: LucideIcon;
   image?: string;
+  // A landscape version of `image` for the full-width hero and link previews. The
+  // hero is roughly 2.5:1, which zooms a square photo right into its middle; when
+  // a product's subject sits off-centre that can leave nothing recognisable.
+  // Cards and the 4:5 quality band keep using the square `image`.
+  wideImage?: string;
 };
 
 export type Category = {
@@ -506,7 +511,7 @@ export const categories: Category[] = [
     name: "Multi-Page Booklets",
     tagline: "Booklets, catalogues and brochures",
     intro:
-      "Stapled and perfect-bound booklets, catalogues, brochures and other multi-page documents.",
+      "Stapled, perfect-bound and hardback booklets, catalogues, brochures and other multi-page documents.",
     icon: BookOpen,
     image: "/booklet.webp",
     items: [
@@ -641,6 +646,38 @@ export const categories: Category[] = [
         ],
         tags: ["Professional finish", "Colour or mono"],
         image: "/report.webp",
+      },
+      // TODO(confirm with the business): cover styles (printed and laminated vs
+      // cloth/buckram with foil lettering), whether binding is done in-house or
+      // sent to a bindery, turnaround and minimum quantity are all unconfirmed, so
+      // the copy below names none of them. Add `specs` once they are known.
+      {
+        name: "Case binding",
+        description:
+          "Hardback case binding for theses and dissertations, reports, memorial books, yearbooks and photo books.",
+        longDescription: [
+          "Case binding is the traditional hardback finish. The pages are bound into a rigid board cover, so the finished book opens cleanly, stands upright on a shelf and lasts for years. It's the binding to choose when a document is being kept rather than read once: a thesis or dissertation for submission, an archive copy of an annual report or board document, a memorial or tribute book for a family, or a school yearbook or photo book.",
+          "We print the pages and proof them back to you before anything is bound, so you approve exactly what goes into the book. A hardback takes longer to make than a stapled or perfect-bound booklet, so tell us your deadline when you ask for a quote, especially a submission date, and we'll tell you what's achievable and the latest date to send your final file. We deliver anywhere in the UK, or you can collect.",
+        ],
+        highlights: [
+          {
+            label: "Built to last",
+            detail:
+              "A rigid board cover that stands on a shelf and survives years of handling.",
+          },
+          {
+            label: "Proofed first",
+            detail: "You approve the pages before anything is bound.",
+          },
+          {
+            label: "Deadline first",
+            detail:
+              "Give us your submission or event date and we'll work back from it.",
+          },
+        ],
+        tags: ["Hardback", "Keepsake finish"],
+        image: "/case-binding.webp",
+        wideImage: "/case-binding-wide.webp",
       },
       {
         name: "Programmes",
