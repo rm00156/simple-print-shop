@@ -130,7 +130,8 @@ export default async function AboutPage() {
               paragraph, and confirm the years for Old Kent Road → Peckham → Beckenham
               if the move is ever turned into a timeline graphic. */}
           <p className="mt-4 text-sm leading-[1.7] text-ink-2">
-            Bluwave started in {site.foundedYear} and has grown up alongside
+            Bluwave (some of you know us as {site.alternateName}) started in{" "}
+            {site.foundedYear} and has grown up alongside
             this part of London — starting out on Old Kent Road, moving to
             Peckham, and now based at our premises in{" "}
             {site.address.addressLocality}. We&apos;re still independent, still
