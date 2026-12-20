@@ -14,7 +14,7 @@ export const businessId = `${siteUrl}/#business`;
 
 export const site = {
   name: "Bluwave",
-  tagline: "South east London's local print shop, since 2004",
+  tagline: "South east London's local print shop, since 2003",
   strapline: "Design & print made simple",
   heroHighlight: "Your print job, in your hands in 24–48 hours",
   heroMessage:
@@ -35,7 +35,7 @@ export const site = {
   // LocalBusiness schema's areaServed claims them. The unit sits where Lewisham
   // and Bromley boroughs meet, so both boroughs belong here, not just Beckenham.
   areasServed: ["Lower Sydenham", "Sydenham", "Beckenham", "Catford", "Lewisham", "Bromley"],
-  foundedYear: 2004,
+  foundedYear: 2003,
   turnaround: "24-48hr",
   reviews: {
     rating: 4.9,
