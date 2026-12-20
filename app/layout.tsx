@@ -103,6 +103,7 @@ const jsonLd = {
   // Lets the homepage's WebSite node point at this one as its publisher.
   "@id": businessId,
   name: site.name,
+  alternateName: site.alternateName,
   telephone: site.phoneHref.replace(/^tel:/, ""),
   email: site.email,
   url: siteUrl,

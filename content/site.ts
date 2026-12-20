@@ -14,6 +14,10 @@ export const businessId = `${siteUrl}/#business`;
 
 export const site = {
   name: "Bluwave",
+  // How customers actually type the name: "blue wave" was the top search on the
+  // Google Business Profile (180 searches Jul–Dec 2026) against 19 for "bluewave".
+  // Claimed as schema.org alternateName and said once on the About page.
+  alternateName: "Blue Wave",
   tagline: "South east London's local print shop, since 2003",
   strapline: "Design & print made simple",
   heroHighlight: "Your print job, in your hands in 24–48 hours",
