@@ -53,6 +53,10 @@ export function SiteFooter() {
           <div className="inline-flex rounded-2xl bg-white p-3">
             <Image src="/logo.webp" alt={site.name} width={170} height={48} className="h-10 w-auto" />
           </div>
+          <p className="mt-4 max-w-xs text-sm text-ink-2">
+            Printing for businesses and families across {site.areasServed.slice(0, -1).join(", ")} and{" "}
+            {site.areasServed.at(-1)}.
+          </p>
         </div>
 
         <div className="grid grid-cols-1 gap-y-8 sm:grid-cols-3 sm:gap-x-10 lg:flex lg:gap-x-16">
