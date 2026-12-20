@@ -20,7 +20,7 @@ export const site = {
   heroMessage:
     "Same-day quote, a proof before anything runs, and someone on the end of the phone if you need them.",
   description:
-    "Business cards, flyers, brochures and funeral stationery, printed round the corner in Lower Sydenham and Beckenham, south east London, and delivered fast.",
+    "Business cards, flyers, brochures and funeral stationery, printed round the corner in Lower Sydenham and Beckenham, on the Lewisham–Bromley border, and delivered fast.",
   phone: "020 7277 7663",
   phoneHref: "tel:+442072777663",
   // Dedicated funeral stationery sister site — the funeral page links out to this.
@@ -31,6 +31,10 @@ export const site = {
     instagram: "https://www.instagram.com/thebluwavegroup/",
   },
   area: "Lower Sydenham, SE London",
+  // The places Bluwave works for, nearest first: the footer names them and the
+  // LocalBusiness schema's areaServed claims them. The unit sits where Lewisham
+  // and Bromley boroughs meet, so both boroughs belong here, not just Beckenham.
+  areasServed: ["Lower Sydenham", "Sydenham", "Beckenham", "Catford", "Lewisham", "Bromley"],
   foundedYear: 2004,
   turnaround: "24-48hr",
   reviews: {

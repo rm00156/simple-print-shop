@@ -118,16 +118,9 @@ const jsonLd = {
     (path) => `${siteUrl}${path}`,
   ),
   ...(address ? { address } : {}),
-  areaServed: [
-    "Lower Sydenham",
-    "Sydenham",
-    // The registered address is Beckenham BR3 — the unit sits on the boundary, so
-    // both names are real and both need to be claimed here.
-    "Beckenham",
-    "Catford",
-    "Bromley",
-    "South East London",
-  ],
+  // The registered address is Beckenham BR3 but the unit sits on the boundary, so
+  // the Sydenham and Lewisham names are real too and need claiming (site.areasServed).
+  areaServed: [...site.areasServed, "South East London"],
   foundingDate: String(site.foundedYear),
   priceRange: "££",
   openingHoursSpecification: site.openingHours.schema,
