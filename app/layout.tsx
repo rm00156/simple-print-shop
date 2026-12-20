@@ -50,7 +50,9 @@ const CF_BEACON_TOKEN = "e67558a00c8e4203a45a015e4b9c0031";
 // Both place names the unit is findable under, kept under ~60 characters so search
 // results don't truncate it. Pages without their own title use it for the document, OG
 // and Twitter titles alike.
-const siteTitle = "Bluwave — print shop in Lower Sydenham & Beckenham";
+// "Printers" leads because it is what people search for ("printer", "printing", "print
+// shop" were the top searches after the name on the Google Business Profile).
+const siteTitle = "Printers in Lower Sydenham & Beckenham | Bluwave";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

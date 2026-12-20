@@ -75,6 +75,9 @@ export type Category = {
   items: CategoryItem[];
   cta: { label: string; href: string };
   metaDescription: string;
+  // Replaces the default "<name> — Beckenham printers" title, for a category people
+  // search for under other words than its name.
+  seoTitle?: string;
 };
 
 export const categories: Category[] = [
@@ -1187,7 +1190,7 @@ export const categories: Category[] = [
     name: "Copying & Business Forms",
     tagline: "Copies and business forms",
     intro:
-      "Black and white and colour copying, plus business forms for the office.",
+      "Photocopying and document printing in black and white or colour, walk in or send the file, plus business forms for the office.",
     icon: Copy,
     image: "/copying-and-business-forms.webp",
     items: [
@@ -1375,7 +1378,11 @@ export const categories: Category[] = [
     ],
     cta: { label: "Request a quote", href: "/quote" },
     metaDescription:
-      "Black and white and colour copying and business forms, printed locally in Lower Sydenham, south east London.",
+      "Photocopying and document printing in black and white or colour, usually same day, from our shop in Lower Sydenham, between Beckenham and Penge.",
+    // "Photocopying" and "document printing" near Beckenham and Penge were most of the
+    // long tail of searches on the Google Business Profile (Jul–Dec 2026), and nobody
+    // searches for "copying & business forms".
+    seoTitle: "Photocopying & document printing in Beckenham",
   },
   {
     slug: "calendars",

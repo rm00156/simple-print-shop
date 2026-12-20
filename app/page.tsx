@@ -102,9 +102,14 @@ export default async function Home() {
         />
         <div className="mx-auto w-full max-w-6xl">
           <div className="max-w-2xl space-y-5">
-            <h1 className="font-display text-4xl leading-[1.1] font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-              {site.heroHighlight}
+            {/* The page's one heading says what and where ("printers", the towns), the
+                words people search for; the big promise underneath stays as it looks. */}
+            <h1 className="ts text-sm font-semibold tracking-wide uppercase">
+              Printers in Lower Sydenham &amp; Beckenham
             </h1>
+            <p className="font-display text-4xl leading-[1.1] font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+              {site.heroHighlight}
+            </p>
             <p className="ts max-w-xl text-base leading-[1.7] sm:text-lg">
               {site.heroMessage}
             </p>

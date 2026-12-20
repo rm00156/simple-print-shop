@@ -20,7 +20,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Button } from "@/components/Button";
 import { getService, services } from "@/content/services";
 import { site } from "@/content/site";
-import { openGraph } from "@/lib/metadata";
+import { localTitle, openGraph } from "@/lib/metadata";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -68,7 +68,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!service) return {};
 
   return {
-    title: service.name,
+    title: localTitle(service.name),
     description: service.metaDescription,
     alternates: { canonical: `/services/${service.slug}` },
     openGraph: openGraph(service.image, service.name),
