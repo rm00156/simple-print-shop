@@ -20,3 +20,11 @@ export function openGraph(image?: string, alt?: string): Metadata["openGraph"] {
     ? { ...sharedOpenGraph, images: [{ url: image, alt: alt ?? site.name }] }
     : sharedOpenGraph;
 }
+
+// Product and category titles name the trade and the town, the words people put into
+// Google ("printers", "Beckenham"). The page title is where those words count most, and
+// "<name> — Beckenham printers" reads properly for every product name, unlike
+// "<name> printed in Beckenham" ("Schools & Education printed in Beckenham").
+export function localTitle(name: string): string {
+  return `${name} — Beckenham printers`;
+}

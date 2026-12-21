@@ -27,7 +27,7 @@ import {
 import { getFromPrice, pricingCatalog } from "@/content/pricing";
 import { businessId, site, siteUrl } from "@/content/site";
 import { tradeLinkForCategory } from "@/content/trade";
-import { openGraph } from "@/lib/metadata";
+import { localTitle, openGraph } from "@/lib/metadata";
 
 type Props = {
   params: Promise<{ slug: string; item: string }>;
@@ -54,7 +54,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!found) return {};
 
   return {
-    title: found.item.name,
+    title: localTitle(found.item.name),
     description: found.item.description,
     alternates: { canonical: `/products/${slug}/${itemSlug}` },
     openGraph: openGraph(
